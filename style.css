@@ -1,0 +1,61 @@
+div {
+    border: 1px solid;
+    border-radius: 20px;
+    padding: 15px;
+    margin: 10px;
+}
+
+.result-boxes {
+    display: none; /* Hides the bottom card until Convert is clicked */
+}
+
+.box {
+    display: inline-flex; /* Makes width/height work and centers text */
+    align-items: center;
+    justify-content: center;
+    border: solid 3px hsl(0, 0%, 28%);
+    border-radius: 8px;
+    font-size: medium;
+    height: 45px;
+    width: 110px;
+    padding: 5px;
+    margin: 5px;
+    box-sizing: border-box;
+}
+
+input {
+    border: solid 3px hsl(0, 0%, 28%);
+    font-size: medium;
+    border-radius: 8px;
+    height: 30px;
+    width: 100px;
+    padding: 5px;
+    margin: 5px;
+}
+
+button {
+    font-size: medium;
+    color: aliceblue;
+    height: 45px;
+    width: 110px;
+    border: 1px;
+    border-radius: 5px;
+    background-color: rgba(57, 56, 56, 0.986);
+    margin: 5px;
+    cursor: pointer;
+}
+
+button:disabled {
+    background-color: #999;
+    cursor: not-allowed;
+}
+
+select {
+    border: solid 3px hsl(0, 0%, 28%);
+    border-radius: 8px;
+    font-size: medium;
+    height: 45px;
+    width: 110px;
+    padding: 5px;
+    margin: 5px;
+}
